@@ -1,0 +1,10 @@
+{
+  "name": "SnapProfit",
+  "short_name": "SnapProfit",
+  "description": "AI Receipt Scanner & Daily Profit Tracker",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0F17",
+  "theme_color": "#0B0F17",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
